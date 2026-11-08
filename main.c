@@ -47,7 +47,7 @@ int main(void)
     {
         aMembres = existeAuMoinsUnMembre(&t.membres);
 
-        afficherTitre("GESTION DE LA TONTINE");
+        afficherTitre("APP DJANGUI : GESTION DE LA TONTINE");
         printf("1. Gestion des membres\n");
         printf("2. Gestion des cycles\n");
         printf("3. Gestion des seances\n");

@@ -5,3 +5,11 @@
 03/10/2026;0;0;Ajout du membre 21 (Jae)
 03/10/2026;0;0;Modification du membre 153 (ZZA)
 07/10/2026;134;0;Creation du cycle : 2 participants, cotisation 10000, ordre tire au sort
+07/10/2026;678;0;Creation du cycle : 2 participants, cotisation 100000, ordre tire au sort
+07/10/2026;678;1;Paiement membre 153 : 50000 FCFA (principal 0, penalites 0, cotisation 50000)
+07/10/2026;678;1;Dette creee pour le membre 153 : principal 50000 FCFA
+07/10/2026;678;1;Dette creee pour le membre 21 : principal 100000 FCFA
+07/10/2026;678;1;Penalite appliquee au membre 153 : 10000 FCFA
+07/10/2026;678;1;Penalite appliquee au membre 21 : 15000 FCFA
+07/10/2026;678;1;Seance 1 cloturee. Beneficiaire ID 153. Brut = 200000 FCFA. Principal retenu = 0 FCFA. Penalites payees = 0 FCFA. Net = 200000 FCFA. Caisse = 0 FCFA.
+07/10/2026;678;2;Paiement membre 153 : 160000 FCFA (principal 50000, penalites 10000, cotisation 100000)
