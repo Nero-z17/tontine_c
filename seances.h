@@ -1,3 +1,4 @@
+/*DEUBOU PEGOUE KAREN DARLA*/
 #ifndef SEANCES_H
 #define SEANCES_H
 
